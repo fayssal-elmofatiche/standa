@@ -1,3 +1,5 @@
+
+
 ---
 title: Stock Analysis Dashboard - *standa*
 emoji: 📈
@@ -30,7 +32,7 @@ To set up the Stock Analysis Dashboard, follow these steps:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/fayssalelmofatiche/standa.git
+git clone https://github.com/fayssal-elmofatiche/standa.git
 ```
 
 2. Navigate to the project directory:
@@ -68,5 +70,3 @@ Acknowledgements
 ## Disclaimer
 
 *standa* is for informational purposes only and does not constitute financial advice.
-
-
